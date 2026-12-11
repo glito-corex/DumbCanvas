@@ -1,4 +1,5 @@
 use napi_derive::napi;
+use std::ffi::c_void;
 use windows::core::*;
 use windows::Win32::Foundation::*;
 use windows::Win32::Graphics::Gdi::*;
@@ -13,7 +14,7 @@ unsafe fn register_window_class(hinstance: HINSTANCE) -> Result<()> {
         lpfnWndProc: Some(window_proc),
         hInstance: hinstance,
         hCursor: LoadCursorW(None, IDC_ARROW)?,
-        hbrBackground: HBRUSH((COLOR_WINDOW.0 + 1) as isize),
+        hbrBackground: HBRUSH((COLOR_WINDOW.0 + 1) as isize as *mut c_void),
         lpszClassName: class_name,
         ..Default::default()
     };
