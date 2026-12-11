@@ -2,18 +2,18 @@ use napi_derive::napi;
 use windows::core::*;
 use windows::Win32::Foundation::*;
 use windows::Win32::Graphics::Gdi::*;
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
 use windows::Win32::UI::WindowsAndMessaging::*;
 
-// Définition de la classe de fenêtre (une seule fois)
 unsafe fn register_window_class(hinstance: HINSTANCE) -> Result<()> {
     let class_name = w!("WinNativeClass");
-    
+
     let wc = WNDCLASSW {
         style: CS_HREDRAW | CS_VREDRAW,
         lpfnWndProc: Some(window_proc),
         hInstance: hinstance,
         hCursor: LoadCursorW(None, IDC_ARROW)?,
-        hbrBackground: (COLOR_WINDOW + 1) as HBRUSH,
+        hbrBackground: HBRUSH((COLOR_WINDOW.0 + 1) as isize),
         lpszClassName: class_name,
         ..Default::default()
     };
@@ -24,7 +24,6 @@ unsafe fn register_window_class(hinstance: HINSTANCE) -> Result<()> {
     Ok(())
 }
 
-// Procédure de fenêtre : gère les messages (fermeture, etc.)
 extern "system" fn window_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: LPARAM) -> LRESULT {
     unsafe {
         match msg {
@@ -32,7 +31,6 @@ extern "system" fn window_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: LPA
                 PostQuitMessage(0);
                 LRESULT(0)
             }
-            // Ici tu peux ajouter tes propres messages pour le design (WM_PAINT, WM_COMMAND...)
             _ => DefWindowProcW(hwnd, msg, wparam, lparam),
         }
     }
@@ -41,15 +39,14 @@ extern "system" fn window_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: LPA
 #[napi]
 pub fn run_window(title: String) -> napi::Result<()> {
     unsafe {
-        let hinstance = GetModuleHandleW(None)?;
-        
-        // Enregistre la classe (si déjà fait, on ignore l'erreur)
+        let hinstance = GetModuleHandleW(None)
+            .map_err(|e| napi::Error::from_reason(format!("GetModuleHandleW failed: {}", e)))?;
+
         let _ = register_window_class(hinstance);
 
         let title_wide: Vec<u16> = title.encode_utf16().chain(std::iter::once(0)).collect();
         let class_name = w!("WinNativeClass");
 
-        // Crée la fenêtre
         let hwnd = CreateWindowExW(
             WINDOW_EX_STYLE::default(),
             class_name,
@@ -63,13 +60,13 @@ pub fn run_window(title: String) -> napi::Result<()> {
             None,
             hinstance,
             None,
-        )?;
+        )
+        .map_err(|e| napi::Error::from_reason(format!("CreateWindowExW failed: {}", e)))?;
 
-        if hwnd.0 == 0 {
-            return Err(napi::Error::from_reason("Échec de la création de la fenêtre"));
+        if hwnd.is_invalid() {
+            return Err(napi::Error::from_reason("Failed to create window"));
         }
 
-        // Boucle de messages (bloquant pour Node)
         let mut msg = MSG::default();
         while GetMessageW(&mut msg, None, 0, 0).as_bool() {
             TranslateMessage(&msg);
