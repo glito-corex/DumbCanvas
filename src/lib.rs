@@ -40,8 +40,9 @@ extern "system" fn window_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: LPA
 #[napi]
 pub fn run_window(title: String) -> napi::Result<()> {
     unsafe {
-        let hinstance = GetModuleHandleW(None)
-            .map_err(|e| napi::Error::from_reason(format!("GetModuleHandleW failed: {}", e)))?;
+        let hinstance: HINSTANCE = GetModuleHandleW(None)
+            .map_err(|e| napi::Error::from_reason(format!("GetModuleHandleW failed: {}", e)))?
+            .into();
 
         let _ = register_window_class(hinstance);
 
