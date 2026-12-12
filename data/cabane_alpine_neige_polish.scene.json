@@ -1,0 +1,938 @@
+{
+ "mode": "real",
+ "nom": "cabane_alpine_neige_polish",
+ "largeur": 1200,
+ "hauteur": 800,
+ "fond": {
+  "type": "lineaire",
+  "x1": 0,
+  "y1": 0,
+  "x2": 0,
+  "y2": 800,
+  "stops": [
+   [
+    0,
+    "#172b49"
+   ],
+   [
+    0.48,
+    "#647f9a"
+   ],
+   [
+    1,
+    "#d4c8b7"
+   ]
+  ]
+ },
+ "etapes": [
+  {
+   "op": "ellipse",
+   "cx": 920,
+   "cy": 155,
+   "rx": 95,
+   "ry": 95,
+   "remplissage": {
+    "type": "radial",
+    "cx": 920,
+    "cy": 155,
+    "r": 110,
+    "fx": 895,
+    "fy": 130,
+    "stops": [
+     [
+      0,
+      "#fff8df"
+     ],
+     [
+      0.55,
+      "#e8d8b5"
+     ],
+     [
+      1,
+      "#8ea4b7"
+     ]
+    ]
+   },
+   "opacite": 0.9,
+   "flou": 3
+  },
+  {
+   "op": "ellipse",
+   "cx": 920,
+   "cy": 155,
+   "rx": 155,
+   "ry": 155,
+   "couleur": "#e9d8b0",
+   "opacite": 0.14,
+   "flou": 55
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     -30,
+     480
+    ],
+    [
+     130,
+     300
+    ],
+    [
+     260,
+     405
+    ],
+    [
+     430,
+     205
+    ],
+    [
+     590,
+     400
+    ],
+    [
+     750,
+     250
+    ],
+    [
+     920,
+     420
+    ],
+    [
+     1080,
+     285
+    ],
+    [
+     1240,
+     475
+    ],
+    [
+     1240,
+     820
+    ],
+    [
+     -30,
+     820
+    ]
+   ],
+   "remplissage": {
+    "type": "lineaire",
+    "x1": 0,
+    "y1": 220,
+    "x2": 0,
+    "y2": 760,
+    "stops": [
+     [
+      0,
+      "#647f9b"
+     ],
+     [
+      1,
+      "#253d56"
+     ]
+    ]
+   },
+   "rugosite": {
+    "amplitude": 9,
+    "pas": 22,
+    "graine": 13
+   },
+   "relief": {
+    "bord": 22,
+    "intensite": 0.25,
+    "angle": -125,
+    "bruit": {
+     "echelle": 65,
+     "hauteur": 1.2,
+     "graine": 8
+    }
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     330,
+     300
+    ],
+    [
+     430,
+     205
+    ],
+    [
+     525,
+     315
+    ],
+    [
+     480,
+     300
+    ],
+    [
+     430,
+     245
+    ],
+    [
+     385,
+     310
+    ]
+   ],
+   "couleur": "#dce5e8",
+   "opacite": 0.92
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     650,
+     360
+    ],
+    [
+     750,
+     250
+    ],
+    [
+     850,
+     365
+    ],
+    [
+     800,
+     345
+    ],
+    [
+     750,
+     290
+    ],
+    [
+     710,
+     355
+    ]
+   ],
+   "couleur": "#e4ebec",
+   "opacite": 0.9
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     1000,
+     380
+    ],
+    [
+     1080,
+     285
+    ],
+    [
+     1165,
+     390
+    ],
+    [
+     1120,
+     370
+    ],
+    [
+     1080,
+     325
+    ],
+    [
+     1040,
+     375
+    ]
+   ],
+   "couleur": "#e3e8e7",
+   "opacite": 0.85
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     -20,
+     525
+    ],
+    [
+     180,
+     420
+    ],
+    [
+     360,
+     500
+    ],
+    [
+     560,
+     395
+    ],
+    [
+     760,
+     520
+    ],
+    [
+     970,
+     410
+    ],
+    [
+     1220,
+     535
+    ],
+    [
+     1220,
+     820
+    ],
+    [
+     -20,
+     820
+    ]
+   ],
+   "remplissage": {
+    "type": "lineaire",
+    "x1": 0,
+    "y1": 400,
+    "x2": 0,
+    "y2": 800,
+    "stops": [
+     [
+      0,
+      "#405b70"
+     ],
+     [
+      1,
+      "#1d3448"
+     ]
+    ]
+   },
+   "rugosite": {
+    "amplitude": 7,
+    "pas": 18,
+    "graine": 31
+   },
+   "relief": {
+    "bord": 18,
+    "intensite": 0.28,
+    "angle": -125,
+    "bruit": {
+     "echelle": 45,
+     "hauteur": 1.1,
+     "graine": 12
+    }
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     -30,
+     650
+    ],
+    [
+     160,
+     565
+    ],
+    [
+     340,
+     620
+    ],
+    [
+     520,
+     540
+    ],
+    [
+     700,
+     640
+    ],
+    [
+     900,
+     550
+    ],
+    [
+     1080,
+     630
+    ],
+    [
+     1240,
+     560
+    ],
+    [
+     1240,
+     830
+    ],
+    [
+     -30,
+     830
+    ]
+   ],
+   "remplissage": {
+    "type": "lineaire",
+    "x1": 0,
+    "y1": 560,
+    "x2": 0,
+    "y2": 820,
+    "stops": [
+     [
+      0,
+      "#d7e0df"
+     ],
+     [
+      1,
+      "#738b98"
+     ]
+    ]
+   },
+   "rugosite": {
+    "amplitude": 10,
+    "pas": 17,
+    "graine": 42
+   },
+   "relief": {
+    "bord": 15,
+    "intensite": 0.42,
+    "angle": -125,
+    "bruit": {
+     "echelle": 35,
+     "hauteur": 1.4,
+     "graine": 19
+    }
+   }
+  },
+  {
+   "op": "ellipse",
+   "cx": 610,
+   "cy": 720,
+   "rx": 500,
+   "ry": 120,
+   "remplissage": {
+    "type": "radial",
+    "cx": 610,
+    "cy": 690,
+    "r": 510,
+    "fx": 540,
+    "fy": 630,
+    "stops": [
+     [
+      0,
+      "#f0eee6"
+     ],
+     [
+      1,
+      "#8299a5"
+     ]
+    ]
+   },
+   "opacite": 0.85,
+   "texture": {
+    "echelle": 9,
+    "force": 0.09,
+    "graine": 6
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     430,
+     560
+    ],
+    [
+     705,
+     560
+    ],
+    [
+     760,
+     720
+    ],
+    [
+     375,
+     720
+    ]
+   ],
+   "couleur": "#172535",
+   "opacite": 0.4,
+   "flou": 12
+  },
+  {
+   "op": "rect",
+   "x": 455,
+   "y": 455,
+   "largeur": 245,
+   "hauteur": 205,
+   "remplissage": {
+    "type": "lineaire",
+    "x1": 455,
+    "y1": 455,
+    "x2": 700,
+    "y2": 660,
+    "stops": [
+     [
+      0,
+      "#795b49"
+     ],
+     [
+      0.5,
+      "#493b36"
+     ],
+     [
+      1,
+      "#252c34"
+     ]
+    ]
+   },
+   "relief": {
+    "bord": 13,
+    "intensite": 0.42,
+    "angle": -125,
+    "bruit": {
+     "echelle": 22,
+     "hauteur": 1.1,
+     "graine": 5
+    }
+   },
+   "texture": {
+    "echelle": 12,
+    "force": 0.12,
+    "graine": 7
+   },
+   "ombre": {
+    "dx": 12,
+    "dy": 18,
+    "flou": 20,
+    "couleur": "#101b29",
+    "opacite": 0.55
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     430,
+     465
+    ],
+    [
+     575,
+     350
+    ],
+    [
+     730,
+     465
+    ],
+    [
+     690,
+     480
+    ],
+    [
+     575,
+     395
+    ],
+    [
+     470,
+     480
+    ]
+   ],
+   "remplissage": {
+    "type": "lineaire",
+    "x1": 430,
+    "y1": 350,
+    "x2": 730,
+    "y2": 480,
+    "stops": [
+     [
+      0,
+      "#344b60"
+     ],
+     [
+      0.5,
+      "#26394b"
+     ],
+     [
+      1,
+      "#182a3c"
+     ]
+    ]
+   },
+   "relief": {
+    "bord": 15,
+    "intensite": 0.5,
+    "angle": -125,
+    "bruit": {
+     "echelle": 20,
+     "hauteur": 1.3,
+     "graine": 11
+    }
+   },
+   "rugosite": {
+    "amplitude": 2,
+    "pas": 10,
+    "graine": 4
+   },
+   "ombre": {
+    "dx": 5,
+    "dy": 9,
+    "flou": 12,
+    "couleur": "#101923",
+    "opacite": 0.5
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     430,
+     465
+    ],
+    [
+     575,
+     350
+    ],
+    [
+     730,
+     465
+    ],
+    [
+     700,
+     457
+    ],
+    [
+     575,
+     375
+    ],
+    [
+     455,
+     465
+    ]
+   ],
+   "couleur": "#dce6e6",
+   "opacite": 0.92
+  },
+  {
+   "op": "rect",
+   "x": 535,
+   "y": 535,
+   "largeur": 70,
+   "hauteur": 125,
+   "couleur": "#18232d",
+   "ombre": {
+    "dx": 4,
+    "dy": 5,
+    "flou": 7,
+    "couleur": "#0b1118",
+    "opacite": 0.7
+   }
+  },
+  {
+   "op": "rect",
+   "x": 545,
+   "y": 545,
+   "largeur": 50,
+   "hauteur": 68,
+   "remplissage": {
+    "type": "radial",
+    "cx": 570,
+    "cy": 575,
+    "r": 65,
+    "stops": [
+     [
+      0,
+      "#ffe7a8"
+     ],
+     [
+      0.55,
+      "#d68c4d"
+     ],
+     [
+      1,
+      "#6b4638"
+     ]
+    ]
+   },
+   "ombre": {
+    "dx": 0,
+    "dy": 0,
+    "flou": 20,
+    "couleur": "#ffc66e",
+    "opacite": 0.7
+   }
+  },
+  {
+   "op": "rect",
+   "x": 630,
+   "y": 505,
+   "largeur": 42,
+   "hauteur": 55,
+   "couleur": "#17232f"
+  },
+  {
+   "op": "rect",
+   "x": 637,
+   "y": 512,
+   "largeur": 28,
+   "hauteur": 40,
+   "couleur": "#f0bd78",
+   "opacite": 0.8,
+   "ombre": {
+    "dx": 0,
+    "dy": 0,
+    "flou": 15,
+    "couleur": "#ffcf82",
+    "opacite": 0.8
+   }
+  },
+  {
+   "op": "rect",
+   "x": 448,
+   "y": 640,
+   "largeur": 260,
+   "hauteur": 18,
+   "couleur": "#dce4e2",
+   "opacite": 0.8
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     390,
+     470
+    ],
+    [
+     575,
+     335
+    ],
+    [
+     760,
+     470
+    ],
+    [
+     735,
+     482
+    ],
+    [
+     575,
+     365
+    ],
+    [
+     410,
+     485
+    ]
+   ],
+   "couleur": "#e8eeee",
+   "opacite": 0.85,
+   "flou": 1
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     0,
+     590
+    ],
+    [
+     100,
+     480
+    ],
+    [
+     190,
+     590
+    ],
+    [
+     160,
+     580
+    ],
+    [
+     100,
+     520
+    ],
+    [
+     40,
+     600
+    ]
+   ],
+   "couleur": "#172d3a",
+   "relief": {
+    "bord": 9,
+    "intensite": 0.38,
+    "angle": -125,
+    "bruit": {
+     "echelle": 18,
+     "hauteur": 1.2,
+     "graine": 2
+    }
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     80,
+     620
+    ],
+    [
+     200,
+     475
+    ],
+    [
+     310,
+     620
+    ],
+    [
+     275,
+     610
+    ],
+    [
+     200,
+     525
+    ],
+    [
+     125,
+     625
+    ]
+   ],
+   "couleur": "#1c3542",
+   "relief": {
+    "bord": 10,
+    "intensite": 0.4,
+    "angle": -125,
+    "bruit": {
+     "echelle": 18,
+     "hauteur": 1.2,
+     "graine": 3
+    }
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     850,
+     610
+    ],
+    [
+     970,
+     455
+    ],
+    [
+     1090,
+     610
+    ],
+    [
+     1055,
+     600
+    ],
+    [
+     970,
+     510
+    ],
+    [
+     885,
+     615
+    ]
+   ],
+   "couleur": "#1a303d",
+   "relief": {
+    "bord": 10,
+    "intensite": 0.4,
+    "angle": -125,
+    "bruit": {
+     "echelle": 18,
+     "hauteur": 1.2,
+     "graine": 9
+    }
+   }
+  },
+  {
+   "op": "polygone",
+   "points": [
+    [
+     1010,
+     640
+    ],
+    [
+     1120,
+     500
+    ],
+    [
+     1230,
+     640
+    ],
+    [
+     1190,
+     625
+    ],
+    [
+     1120,
+     550
+    ],
+    [
+     1050,
+     645
+    ]
+   ],
+   "couleur": "#172d3a",
+   "relief": {
+    "bord": 10,
+    "intensite": 0.4,
+    "angle": -125,
+    "bruit": {
+     "echelle": 18,
+     "hauteur": 1.2,
+     "graine": 10
+    }
+   }
+  },
+  {
+   "op": "ligne",
+   "x1": 0,
+   "y1": 735,
+   "x2": 1200,
+   "y2": 700,
+   "couleur": "#f3f4ed",
+   "opacite": 0.45,
+   "epaisseur": 3
+  },
+  {
+   "op": "ellipse",
+   "cx": 580,
+   "cy": 710,
+   "rx": 190,
+   "ry": 35,
+   "couleur": "#f4c77e",
+   "opacite": 0.12,
+   "flou": 30
+  },
+  {
+   "op": "lumiere",
+   "cx": 570,
+   "cy": 575,
+   "rayon": 190,
+   "couleur": "#ffc878",
+   "intensite": 0.34
+  },
+  {
+   "op": "halo",
+   "seuil": 0.72,
+   "rayon": 28,
+   "intensite": 0.32
+  },
+  {
+   "op": "profondeur",
+   "y_net": 570,
+   "plage": 190,
+   "flou_max": 2.5
+  },
+  {
+   "op": "tonalite",
+   "contraste": 1.08,
+   "saturation": 0.88,
+   "chaleur": 0.06,
+   "teinte_ombres": "#24394b",
+   "teinte_lumieres": "#ffe0b0",
+   "force_teinte": 0.16
+  },
+  {
+   "op": "vignette",
+   "force": 0.32
+  },
+  {
+   "op": "grain",
+   "force": 0.035,
+   "taille": 1.4,
+   "graine": 22
+  }
+ ],
+ "sortie": {
+  "zoom": 1
+ }
+}
